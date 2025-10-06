@@ -14,11 +14,11 @@ function Team() {
           <p className="text-gray-500 mb-12 leading-relaxed">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
           </p>
-          <div className="w-full h-48 rounded-2xl overflow-hidden ">
+          <div className="ml-8">
             <img 
               src={group} 
               alt="Team Group Photo"
-              className="w-full h-full object-cover"
+              className="h-96 w-auto object-contain"
             />
           </div>
         </div>
